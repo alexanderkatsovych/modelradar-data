@@ -39,6 +39,22 @@ Each entry under `models:`:
 | `verified` | no | `true` once confirmed against `source_url`. |
 | `notes` | no | Short free text. |
 
+Note: `id` is unique, but `api_id` is **not** — providers with rolling alias
+endpoints (e.g. DeepSeek's `deepseek-chat`) point several lifecycle entries at
+one API string.
+
+### Generated fields (`models.json` only)
+
+`models.json` also carries pricing and freshness metadata layered on from the
+OpenRouter catalogue. Treat these as **optional** — they are absent for any
+model without an OpenRouter match:
+
+| Field | Notes |
+|---|---|
+| `price_input` / `price_output` | USD per 1M tokens. |
+| `knowledge_cutoff` | Training-data cutoff date, when published. |
+| `last_checked` | ISO date the pricing/metadata was last refreshed. |
+
 ## How ModelRadar uses this data
 
 ModelRadar turns this dataset into a free, always-current
