@@ -1,0 +1,14 @@
+{
+  "name": "modelradar-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open dataset of LLM API model deprecations, retirement dates and pricing.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "license": "CC-BY-4.0",
+  "devDependencies": {
+    "yaml": "^2.6.1"
+  }
+}
