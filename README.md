@@ -12,8 +12,12 @@ is the fastest way to fix it for everyone who relies on ModelRadar.
 
 - **`models.yaml`** — every tracked model and its lifecycle: status,
   deprecation and retirement dates, recommended successor, source link.
-- **`events.yaml`** — change events that are not derivable from a model's
-  lifecycle dates (price changes, rate-limit changes, etc.).
+  This is the human-edited source — **edit this file to contribute**.
+- **`events.yaml`** — change events not derivable from a model's lifecycle.
+- **`models.json`** — a generated, machine-readable snapshot of the dataset
+  (rebuilt from `models.yaml`; do not edit by hand). The
+  [ModelRadar CLI](https://github.com/alexanderkatsovych/modelradar-cli)
+  reads this file.
 
 ## Model schema
 
